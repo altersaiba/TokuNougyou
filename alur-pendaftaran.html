@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5 Langkah Pendaftaran SSW Peternakan — TokuNou Japan</title>
+  <meta name="description" content="Panduan lengkap 5 langkah menuju kerja di peternakan Jepang lewat program Tokutei Ginou (SSW): belajar bahasa, ujian, matching, dokumen visa, sampai keberangkatan — lengkap data resmi terbaru." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Noto+Serif+JP:wght@400;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy:      #0A2550;
+      --blue:      #1A5DAD;
+      --blue-mid:  #3B82C4;
+      --blue-light:#DBEEFF;
+      --white:     #FFFFFF;
+      --off-white: #F0F6FF;
+      --gray-200:  #C9DFFF;
+      --gray-400:  #7BAAD4;
+      --gray-600:  #3D6A9E;
+      --gray-800:  #1A3A6B;
+      --green:     #059669;
+      --green-light:#DCFCE7;
+      --amber:     #D97706;
+      --font-display: 'Sora', sans-serif;
+      --font-jp:      'Noto Serif JP', serif;
+      --font-body:    'DM Sans', sans-serif;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 2px 8px rgba(11,31,58,.07);
+      --shadow-md: 0 6px 24px rgba(11,31,58,.12);
+      --transition: .25s ease;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--gray-800); background: var(--white); line-height: 1.7; overflow-x: hidden; }
+    a { text-decoration: none; color: inherit; }
+    .container { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    section { padding: 88px 0; }
+
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: 50px; font-family: var(--font-display); font-weight: 600; font-size: .95rem; border: 2px solid transparent; cursor: pointer; transition: transform var(--transition), box-shadow var(--transition), background var(--transition); white-space: nowrap; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-lg { padding: 18px 36px; font-size: 1.05rem; }
+    .btn-white { background: var(--white); color: var(--navy); font-weight: 700; box-shadow: 0 4px 20px rgba(0,0,0,.2); }
+    .btn-white:hover { background: var(--blue-light); }
+    .btn-ghost { background: rgba(255,255,255,.1); color: var(--white); border: 2px solid rgba(255,255,255,.3); }
+    .btn-ghost:hover { background: rgba(255,255,255,.18); border-color: rgba(255,255,255,.6); }
+
+    /* NAVBAR */
+    .navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(11,31,58,.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,.08); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .nav-logo { display: flex; align-items: center; gap: 10px; color: var(--white); }
+    .nav-logo .logo-mark { width: 36px; height: 36px; background: var(--blue-mid); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: var(--font-jp); font-size: 1.1rem; color: var(--white); font-weight: 700; }
+    .nav-logo .logo-text { font-family: var(--font-display); font-weight: 700; font-size: 1rem; line-height: 1.2; }
+    .nav-logo .logo-sub { font-size: .7rem; color: rgba(255,255,255,.55); font-weight: 400; }
+    .nav-back { display: flex; align-items: center; gap: 6px; color: rgba(255,255,255,.8); font-size: .9rem; font-weight: 500; font-family: var(--font-display); transition: color var(--transition); }
+    .nav-back:hover { color: var(--white); }
+    .nav-back:hover svg { transform: translateX(-3px); }
+    .nav-back svg { transition: transform var(--transition); }
+
+    .progress-bar { position: fixed; top: 68px; left: 0; height: 3px; background: linear-gradient(90deg, #059669, #1A5DAD, #D97706); z-index: 999; width: 0%; transition: width .1s ease; }
+
+    /* SUBNAV */
+    .subnav { position: sticky; top: 68px; z-index: 900; background: var(--white); border-bottom: 1px solid var(--gray-200); box-shadow: var(--shadow-sm); }
+    .subnav-scroll { display: flex; gap: 8px; padding: 12px 24px; max-width: 1100px; margin: 0 auto; overflow-x: auto; scrollbar-width: none; }
+    .subnav-scroll::-webkit-scrollbar { display: none; }
+    .subnav-pill { flex-shrink: 0; padding: 8px 16px; border-radius: 50px; font-size: .8rem; font-weight: 700; color: var(--gray-600); background: var(--off-white); white-space: nowrap; transition: all var(--transition); font-family: var(--font-display); }
+    .subnav-pill:hover { background: var(--blue-light); color: var(--navy); }
+    .subnav-pill.active { background: var(--blue); color: var(--white); }
+
+    /* HERO */
+    #hero { position: relative; min-height: 66vh; background: linear-gradient(155deg, #0A2550 0%, #0d4d5c 55%, #065f46 100%); display: flex; align-items: center; padding: 130px 0 70px; overflow: hidden; }
+    .hero-bg .c1 { position: absolute; top: -80px; right: -80px; width: 500px; height: 500px; background: radial-gradient(circle, rgba(5,150,105,.35) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
+    .hero-bg .c2 { position: absolute; bottom: -60px; left: -60px; width: 320px; height: 320px; background: radial-gradient(circle, rgba(219,238,255,.12) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
+    .hero-bg .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); background-size: 48px 48px; pointer-events: none; }
+    .kanji-deco { position: absolute; right: 4%; top: 50%; transform: translateY(-50%); font-family: var(--font-jp); font-size: clamp(5rem,12vw,11rem); color: rgba(255,255,255,.06); line-height: 1; pointer-events: none; user-select: none; writing-mode: vertical-rl; letter-spacing: .1em; }
+    .hero-content { position: relative; z-index: 2; color: var(--white); }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); border-radius: 50px; padding: 6px 16px; font-family: var(--font-display); font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 26px; }
+    #hero h1 { font-family: var(--font-display); font-size: clamp(2.1rem,5.2vw,3.8rem); font-weight: 800; line-height: 1.12; letter-spacing: -.02em; margin-bottom: 18px; }
+    #hero h1 em { font-style: normal; color: #6EE7B7; }
+    .hero-desc { font-size: 1.05rem; line-height: 1.75; color: rgba(255,255,255,.82); max-width: 580px; margin-bottom: 30px; }
+    .hero-strip { display: flex; gap: 0; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: var(--radius-md); overflow: hidden; max-width: 660px; flex-wrap: wrap; }
+    .hs-item { flex: 1; min-width: 130px; padding: 16px 14px; text-align: center; border-right: 1px solid rgba(255,255,255,.1); }
+    .hs-item:last-child { border-right: none; }
+    .hs-val { font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; color: #6EE7B7; line-height: 1; }
+    .hs-key { font-size: .66rem; color: rgba(255,255,255,.58); font-weight: 500; margin-top: 4px; line-height: 1.4; }
+
+    /* SECTION HEADER */
+    .section-header { text-align: center; margin-bottom: 48px; }
+    .section-header .eyebrow { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 12px; }
+    .section-header h2 { font-family: var(--font-display); font-size: clamp(1.6rem,3.3vw,2.6rem); font-weight: 700; line-height: 1.2; color: var(--navy); }
+    .section-header p { color: var(--gray-600); margin-top: 14px; font-size: .98rem; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.75; }
+
+    .reveal { opacity: 0; transform: translateY(26px); transition: opacity .55s ease, transform .55s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* STEP TOPIC BLOCK */
+    #langkah-langkah { background: var(--off-white); }
+    .step-block { margin-bottom: 64px; }
+    .step-block:last-child { margin-bottom: 0; }
+    .step-label { display: inline-flex; align-items: center; gap: 8px; background: var(--navy); color: var(--white); border-radius: 50px; padding: 6px 18px; font-family: var(--font-display); font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 24px; }
+    .step-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-lg); padding: 40px; box-shadow: var(--shadow-sm); }
+    .step-layout { display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: start; }
+    .step-illust { display: flex; align-items: center; justify-content: center; }
+    .step-illust svg { width: 100%; max-width: 200px; height: auto; }
+    .step-body h3 { font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .step-duration { display: inline-flex; align-items: center; gap: 6px; background: var(--off-white); border: 1px solid var(--gray-200); border-radius: 50px; padding: 4px 14px; font-size: .78rem; font-weight: 700; color: var(--blue); margin-bottom: 16px; }
+    .step-body > p.desc { font-size: .93rem; color: var(--gray-600); line-height: 1.8; margin-bottom: 20px; }
+    .step-sublist { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+    .step-sublist .sl-item { display: flex; gap: 12px; align-items: flex-start; background: var(--off-white); border-radius: 12px; padding: 12px 16px; }
+    .step-sublist .sl-num { flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--blue); color: var(--white); font-size: .72rem; font-weight: 800; display: flex; align-items: center; justify-content: center; font-family: var(--font-display); }
+    .step-sublist .sl-text { font-size: .85rem; color: var(--gray-800); line-height: 1.6; }
+    .step-sublist .sl-text strong { color: var(--navy); }
+    .step-box { border-radius: 12px; padding: 16px 18px; font-size: .85rem; line-height: 1.65; margin-top: 8px; }
+    .step-box.tip { background: var(--green-light); border-left: 3px solid var(--green); color: #065F46; }
+    .step-box.warn { background: #FEF3C7; border-left: 3px solid var(--amber); color: #78350F; }
+    .step-box strong { color: var(--navy); }
+    .step-links { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+    .step-link-btn { display: inline-flex; align-items: center; gap: 6px; background: var(--blue-light); color: var(--blue); font-family: var(--font-display); font-size: .8rem; font-weight: 700; padding: 8px 16px; border-radius: 50px; transition: background var(--transition); }
+    .step-link-btn:hover { background: var(--gray-200); }
+
+    .test-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 20px; }
+    .test-card { border: 1px solid var(--gray-200); border-radius: 12px; padding: 16px 18px; }
+    .test-card h4 { font-family: var(--font-display); font-size: .88rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .test-card ul { padding-left: 18px; }
+    .test-card li { font-size: .8rem; color: var(--gray-600); line-height: 1.6; margin-bottom: 2px; }
+
+    /* DATA & FAKTA */
+    #data-fakta { background: var(--white); }
+    .fakta-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .fakta-card { background: var(--off-white); border: 1px solid var(--gray-200); border-radius: var(--radius-md); padding: 26px; display: flex; gap: 16px; align-items: flex-start; }
+    .fakta-card .fc-icon { flex-shrink: 0; width: 46px; height: 46px; border-radius: 12px; background: var(--blue-light); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; }
+    .fakta-card .fc-val { font-family: var(--font-display); font-size: 1.3rem; font-weight: 800; color: var(--navy); line-height: 1.15; }
+    .fakta-card .fc-desc { font-size: .82rem; color: var(--gray-600); margin-top: 4px; line-height: 1.6; }
+    .fakta-source { text-align: center; font-size: .78rem; color: var(--gray-400); margin-top: 28px; line-height: 1.7; }
+
+    /* TIPS / DOS DONTS */
+    #tips-lolos { background: var(--navy); color: var(--white); }
+    #tips-lolos .section-header h2 { color: var(--white); }
+    #tips-lolos .section-header p { color: rgba(255,255,255,.65); }
+    #tips-lolos .section-header .eyebrow { color: #6EE7B7; }
+    .dd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .dd-col { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius-lg); padding: 28px; }
+    .dd-col h3 { font-family: var(--font-display); font-size: 1rem; font-weight: 700; margin-bottom: 18px; display: flex; align-items: center; gap: 8px; }
+    .dd-col.do h3 { color: #6EE7B7; }
+    .dd-col.dont h3 { color: #FCA5A5; }
+    .dd-item { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 12px; font-size: .85rem; color: rgba(255,255,255,.8); line-height: 1.6; }
+    .dd-item:last-child { margin-bottom: 0; }
+    .dd-item span.mark { flex-shrink: 0; font-weight: 700; }
+    .dd-col.do .mark { color: #6EE7B7; }
+    .dd-col.dont .mark { color: #FCA5A5; }
+
+    /* CTA */
+    #cta-section { background: linear-gradient(155deg, #052e16, #0A2550); padding: 84px 0; }
+    .cta-inner { text-align: center; color: var(--white); }
+    .cta-inner .ey { display: inline-block; color: #6EE7B7; font-size: .76rem; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 14px; }
+    .cta-inner h2 { font-family: var(--font-display); font-size: clamp(1.7rem,3.8vw,2.7rem); font-weight: 800; color: var(--white); margin-bottom: 14px; line-height: 1.2; }
+    .cta-inner p { font-size: 1rem; color: rgba(255,255,255,.72); margin-bottom: 34px; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .cta-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+    footer { background: var(--navy); color: rgba(255,255,255,.5); text-align: center; padding: 30px 24px; font-size: .8rem; }
+    footer a { color: rgba(255,255,255,.7); }
+    footer a:hover { color: var(--white); }
+
+    @media (max-width: 860px) {
+      .step-layout { grid-template-columns: 1fr; }
+      .step-illust { max-width: 140px; margin: 0 auto 12px; }
+      .test-compare { grid-template-columns: 1fr; }
+      .fakta-grid { grid-template-columns: 1fr; }
+      .dd-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      section { padding: 56px 0; }
+      .step-card { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-mark">農</div>
+        <div>
+          <div class="logo-text">TokuNou Japan</div>
+          <div class="logo-sub">Tokutei Ginou Peternakan</div>
+        </div>
+      </a>
+      <a href="index.html" class="nav-back">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M10 12L6 8L10 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Kembali ke Beranda
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"><div class="c1"></div><div class="c2"></div><div class="grid"></div></div>
+  <div class="kanji-deco">道</div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow">🚀 Panduan Lengkap · Alur Pendaftaran</div>
+      <h1>5 Langkah Menuju Kerja<br>di <em>Peternakan Jepang</em></h1>
+      <p class="hero-desc">Terlihat panjang? Tenang — setiap langkah punya panduan, estimasi waktu, dan tips lolosnya sendiri. Kamu tidak perlu berjalan sendirian, dan ribuan pekerja Indonesia sudah membuktikan jalur ini bisa ditempuh.</p>
+      <div class="hero-strip">
+        <div class="hs-item"><div class="hs-val">5 Langkah</div><div class="hs-key">Dari nol sampai berangkat</div></div>
+        <div class="hs-item"><div class="hs-val">6–12 Bln</div><div class="hs-key">Rata-rata persiapan bahasa</div></div>
+        <div class="hs-item"><div class="hs-val">2 Ujian</div><div class="hs-key">Bahasa + keterampilan</div></div>
+        <div class="hs-item"><div class="hs-val">336.196</div><div class="hs-key">Pemegang visa SSW di Jepang (Jun 2025)</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUBNAV -->
+<div class="subnav">
+  <div class="subnav-scroll" id="subnavScroll">
+    <a href="#langkah-1" class="subnav-pill">📚 Langkah 1</a>
+    <a href="#langkah-2" class="subnav-pill">📝 Langkah 2</a>
+    <a href="#langkah-3" class="subnav-pill">🤝 Langkah 3</a>
+    <a href="#langkah-4" class="subnav-pill">📄 Langkah 4</a>
+    <a href="#langkah-5" class="subnav-pill">✈️ Langkah 5</a>
+    <a href="#data-fakta" class="subnav-pill">📊 Data & Fakta</a>
+    <a href="#tips-lolos" class="subnav-pill">💡 Tips Lolos</a>
+  </div>
+</div>
+
+<!-- LANGKAH-LANGKAH -->
+<section id="langkah-langkah">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow" style="color:var(--blue);">🗺️ Peta Perjalanan</span>
+      <h2>5 Langkah Menuju Jepang,<br>Sesederhana Ini</h2>
+      <p>Setiap langkah dijabarkan lengkap dengan sub-langkah, estimasi waktu, dan hal yang sering terlewat calon pekerja — supaya kamu tahu persis harus mulai dari mana.</p>
+    </div>
+
+    <div class="step-block reveal" id="langkah-1">
+      <div class="step-label">Langkah 1 dari 5</div>
+      <div class="step-card">
+        <div class="step-layout">
+          <div class="step-illust">
+            <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="100" cy="164" rx="70" ry="8" fill="var(--off-white)"/>
+              <path d="M30 60 Q30 50 42 50 L96 50 L96 140 L42 140 Q30 140 30 130 Z" fill="var(--blue-light)"/>
+              <path d="M170 60 Q170 50 158 50 L104 50 L104 140 L158 140 Q170 140 170 130 Z" fill="var(--blue)"/>
+              <line x1="100" y1="50" x2="100" y2="140" stroke="var(--white)" stroke-width="2"/>
+              <line x1="40" y1="66" x2="86" y2="66" stroke="var(--white)" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+              <line x1="40" y1="78" x2="86" y2="78" stroke="var(--white)" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+              <line x1="40" y1="90" x2="76" y2="90" stroke="var(--white)" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+              <rect x="112" y="14" width="66" height="44" rx="12" fill="var(--amber)"/>
+              <path d="M124 58 L118 72 L136 58 Z" fill="var(--amber)"/>
+              <text x="145" y="42" font-family="'Noto Serif JP', serif" font-size="22" fill="var(--white)" text-anchor="middle">あ</text>
+              <circle cx="34" cy="24" r="10" fill="var(--green)"/>
+              <path d="M34 18v6l4 4" stroke="var(--white)" stroke-width="2" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <div class="step-body">
+            <span class="step-duration">⏱ 6–12 bulan</span>
+            <h3>Belajar Bahasa Jepang</h3>
+            <p class="desc">Mulai dari nol pun bisa. Target minimal setara JLPT N4 atau JFT-Basic level A2 — level yang cukup untuk komunikasi dasar sehari-hari di tempat kerja. Konsistensi jauh lebih penting daripada belajar maraton sesekali.</p>
+            <div class="step-sublist">
+              <div class="sl-item"><span class="sl-num">1</span><span class="sl-text"><strong>Tentukan target ujian</strong> — JFT-Basic (format lebih ringkas, sering jadi pilihan SSW) atau JLPT N4, sesuaikan dengan jadwal ujian yang tersedia di kotamu.</span></div>
+              <div class="sl-item"><span class="sl-num">2</span><span class="sl-text"><strong>Kuasai dasar dulu</strong> — hiragana, katakana, sekitar 300–600 kosakata dasar, dan pola kalimat sederhana (~N5–N4).</span></div>
+              <div class="sl-item"><span class="sl-num">3</span><span class="sl-text"><strong>Latihan aktif tiap hari</strong> — minimal 30 menit, kombinasikan aplikasi (Duolingo, Anki), video YouTube, dan latihan soal, bukan cuma teori.</span></div>
+              <div class="sl-item"><span class="sl-num">4</span><span class="sl-text"><strong>Simulasi ujian</strong> — kerjakan paket soal resmi/latihan mendekati jadwal ujian agar terbiasa dengan format dan tekanan waktu.</span></div>
+            </div>
+            <div class="step-box tip"><strong>Tips:</strong> Prioritaskan listening & reading dulu — dua skill inilah yang paling banyak diuji di JFT-Basic maupun JLPT N4, sebelum memperhalus writing/grammar rumit.</div>
+            <div class="step-links">
+              <a href="ujian-bahasa-jepang.html" class="step-link-btn">📘 Materi Ujian Bahasa →</a>
+              <a href="kosakata-peternakan.html" class="step-link-btn">🗣️ Glosarium Kosakata →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-block reveal" id="langkah-2">
+      <div class="step-label">Langkah 2 dari 5</div>
+      <div class="step-card">
+        <div class="step-layout">
+          <div class="step-illust">
+            <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="100" cy="164" rx="70" ry="8" fill="var(--off-white)"/>
+              <rect x="52" y="24" width="96" height="128" rx="10" fill="var(--white)" stroke="var(--gray-200)" stroke-width="2"/>
+              <rect x="80" y="16" width="40" height="16" rx="6" fill="var(--gray-400)"/>
+              <line x1="66" y1="56" x2="134" y2="56" stroke="var(--gray-200)" stroke-width="3" stroke-linecap="round"/>
+              <line x1="66" y1="72" x2="134" y2="72" stroke="var(--gray-200)" stroke-width="3" stroke-linecap="round"/>
+              <line x1="66" y1="88" x2="112" y2="88" stroke="var(--gray-200)" stroke-width="3" stroke-linecap="round"/>
+              <rect x="62" y="102" width="18" height="18" rx="4" fill="var(--green)"/>
+              <path d="M67 111l4 4 8-9" stroke="var(--white)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="88" y="102" width="18" height="18" rx="4" fill="var(--green)"/>
+              <path d="M93 111l4 4 8-9" stroke="var(--white)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="114" y="102" width="18" height="18" rx="4" fill="var(--blue-light)" stroke="var(--blue)" stroke-width="2"/>
+              <circle cx="150" cy="130" r="30" fill="var(--amber)"/>
+              <text x="150" y="126" font-family="'Noto Serif JP', serif" font-size="13" fill="var(--white)" text-anchor="middle">合格</text>
+              <text x="150" y="140" font-family="'Sora', sans-serif" font-size="8" font-weight="700" fill="var(--white)" text-anchor="middle">PASS</text>
+            </svg>
+          </div>
+          <div class="step-body">
+            <span class="step-duration">⏱ 1–3 bulan persiapan</span>
+            <h3>Ujian Tokutei Ginou (SSW)</h3>
+            <p class="desc">Ada dua ujian wajib yang menentukan kelayakanmu, dan keduanya bisa diikuti langsung di Indonesia — tidak perlu terbang ke Jepang dulu.</p>
+            <div class="test-compare">
+              <div class="test-card">
+                <h4>🗣️ Tes Bahasa Jepang</h4>
+                <ul>
+                  <li>JFT-Basic (level A2) atau JLPT N4</li>
+                  <li>Format: listening & reading, berbasis komputer/kertas</li>
+                  <li>Menguji kemampuan komunikasi dasar kerja</li>
+                </ul>
+              </div>
+              <div class="test-card">
+                <h4>🐄 Tes Keterampilan Sektor</h4>
+                <ul>
+                  <li>Livestock Farming Skill Evaluation Test</li>
+                  <li>Materi: perawatan ternak, pakan, kandang, K3</li>
+                  <li>Bentuk tertulis (pilihan ganda) & praktik dasar</li>
+                </ul>
+              </div>
+            </div>
+            <div class="step-box warn"><strong>Perlu diingat:</strong> Dua ujian ini terpisah dan harus lulus keduanya. Banyak kandidat fokus di satu ujian saja dan kaget saat ujian satunya juga butuh persiapan serius.</div>
+            <div class="step-links">
+              <a href="ujian-sektor-peternakan.html" class="step-link-btn">🐄 Materi Ujian Peternakan →</a>
+              <a href="ujian-sapi-perah.html" class="step-link-btn">🎯 Simulasi Ujian →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-block reveal" id="langkah-3">
+      <div class="step-label">Langkah 3 dari 5</div>
+      <div class="step-card">
+        <div class="step-layout">
+          <div class="step-illust">
+            <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="100" cy="164" rx="70" ry="8" fill="var(--off-white)"/>
+              <rect x="30" y="40" width="140" height="90" rx="12" fill="var(--navy)"/>
+              <rect x="42" y="52" width="116" height="66" rx="6" fill="var(--blue-light)"/>
+              <circle cx="75" cy="82" r="16" fill="var(--blue)"/>
+              <circle cx="75" cy="74" r="7" fill="var(--white)"/>
+              <path d="M62 96 Q75 84 88 96 Z" fill="var(--white)"/>
+              <circle cx="125" cy="82" r="16" fill="var(--green)"/>
+              <circle cx="125" cy="74" r="7" fill="var(--white)"/>
+              <path d="M112 96 Q125 84 138 96 Z" fill="var(--white)"/>
+              <rect x="80" y="130" width="40" height="10" rx="5" fill="var(--gray-400)"/>
+              <circle cx="160" cy="30" r="18" fill="var(--amber)"/>
+              <path d="M152 30l6 6 10-12" stroke="var(--white)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="step-body">
+            <span class="step-duration">⏱ 1–2 bulan</span>
+            <h3>Proses Matching & Interview</h3>
+            <p class="desc">Setelah lulus ujian, kamu mendaftar ke perusahaan peternakan Jepang lewat lembaga pengirim resmi (P3MI/LPK terdaftar BP2MI). Wawancara biasanya dilakukan online dengan calon pemberi kerja langsung.</p>
+            <div class="step-sublist">
+              <div class="sl-item"><span class="sl-num">1</span><span class="sl-text"><strong>Pilih lembaga pengirim resmi</strong> — pastikan terdaftar di BP2MI/KP2MI, hindari calo atau agen tak berizin.</span></div>
+              <div class="sl-item"><span class="sl-num">2</span><span class="sl-text"><strong>Ikuti sesi matching</strong> — profil dan hasil ujianmu ditawarkan ke beberapa perusahaan peternakan yang sedang mencari pekerja.</span></div>
+              <div class="sl-item"><span class="sl-num">3</span><span class="sl-text"><strong>Interview online</strong> — biasanya via video call, tanya jawab seputar motivasi, kesiapan fisik, dan pemahaman dasar pekerjaan.</span></div>
+              <div class="sl-item"><span class="sl-num">4</span><span class="sl-text"><strong>Terima penawaran kerja</strong> — jika cocok kedua pihak, lanjut ke tahap dokumen resmi.</span></div>
+            </div>
+            <div class="step-box warn"><strong>Waspada:</strong> Jangan pernah membayar biaya besar di muka ke pihak yang tidak jelas legalitasnya. Cek lembaga pengirim lewat situs resmi BP2MI sebelum menyerahkan dokumen atau uang apa pun.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-block reveal" id="langkah-4">
+      <div class="step-label">Langkah 4 dari 5</div>
+      <div class="step-card">
+        <div class="step-layout">
+          <div class="step-illust">
+            <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="100" cy="164" rx="70" ry="8" fill="var(--off-white)"/>
+              <rect x="36" y="30" width="80" height="112" rx="8" fill="var(--white)" stroke="var(--gray-200)" stroke-width="2"/>
+              <line x1="48" y1="46" x2="104" y2="46" stroke="var(--gray-200)" stroke-width="3" stroke-linecap="round"/>
+              <line x1="48" y1="58" x2="104" y2="58" stroke="var(--gray-200)" stroke-width="3" stroke-linecap="round"/>
+              <line x1="48" y1="70" x2="88" y2="70" stroke="var(--gray-200)" stroke-width="3" stroke-linecap="round"/>
+              <rect x="60" y="86" width="20" height="24" rx="3" fill="var(--blue-light)"/>
+              <rect x="72" y="34" width="86" height="120" rx="8" fill="var(--navy)"/>
+              <circle cx="115" cy="70" r="20" fill="var(--blue-mid)"/>
+              <text x="115" y="76" font-family="'Noto Serif JP', serif" font-size="16" fill="var(--white)" text-anchor="middle">日</text>
+              <text x="115" y="112" font-family="'Sora', sans-serif" font-size="7" font-weight="700" fill="rgba(255,255,255,.7)" text-anchor="middle">PASSPORT</text>
+              <line x1="90" y1="122" x2="140" y2="122" stroke="rgba(255,255,255,.3)" stroke-width="2"/>
+              <g transform="rotate(-18 152 116)">
+                <rect x="128" y="98" width="48" height="36" rx="6" fill="var(--amber)" opacity=".95"/>
+                <text x="152" y="120" font-family="'Sora', sans-serif" font-size="9" font-weight="800" fill="var(--white)" text-anchor="middle">VISA</text>
+              </g>
+            </svg>
+          </div>
+          <div class="step-body">
+            <span class="step-duration">⏱ 2–3 bulan</span>
+            <h3>Pengurusan Dokumen & Visa</h3>
+            <p class="desc">Setelah diterima, perusahaan Jepang mengajukan Certificate of Eligibility (COE) ke imigrasi Jepang — dokumen kunci sebelum visa bisa diproses. Prosesnya cukup memakan waktu, jadi kesabaran di tahap ini sangat penting.</p>
+            <div class="step-sublist">
+              <div class="sl-item"><span class="sl-num">1</span><span class="sl-text"><strong>Pengajuan COE</strong> oleh perusahaan Jepang ke kantor imigrasi setempat — rata-rata terbit dalam 2–3 bulan setelah dokumen lengkap diterima.</span></div>
+              <div class="sl-item"><span class="sl-num">2</span><span class="sl-text"><strong>Registrasi SISKOTKLN</strong> lewat BP2MI untuk mendapatkan e-KTKLN, dokumen wajib bagi setiap PMI sebelum berangkat.</span></div>
+              <div class="sl-item"><span class="sl-num">3</span><span class="sl-text"><strong>Lengkapi dokumen pribadi</strong> — paspor, ijazah, SKCK, surat keterangan sehat, dan pas foto sesuai standar imigrasi Jepang.</span></div>
+              <div class="sl-item"><span class="sl-num">4</span><span class="sl-text"><strong>Pengajuan visa</strong> ke Japan Visa Application Center (JVAC) setelah COE terbit.</span></div>
+            </div>
+            <div class="step-box tip"><strong>Tips:</strong> Siapkan semua dokumen jauh-jauh hari dan simpan salinan digital. Kesalahan kecil seperti pas foto tidak sesuai standar adalah penyebab umum keterlambatan proses.</div>
+            <div class="step-links">
+              <a href="checklist-dokumen.html" class="step-link-btn">📋 Checklist Dokumen Lengkap →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-block reveal" id="langkah-5">
+      <div class="step-label">Langkah 5 dari 5</div>
+      <div class="step-card">
+        <div class="step-layout">
+          <div class="step-illust">
+            <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="100" cy="164" rx="70" ry="8" fill="var(--off-white)"/>
+              <path d="M40 140 L100 40 L160 140 Z" fill="var(--blue)"/>
+              <path d="M80 82 L100 40 L120 82 L108 82 L100 68 L92 82 Z" fill="var(--white)"/>
+              <path d="M40 140 L100 40 L160 140 L140 140 L100 76 L60 140 Z" fill="var(--navy)" opacity=".25"/>
+              <circle cx="150" cy="46" r="12" fill="#FDE68A" opacity=".9"/>
+              <g transform="translate(40,54) rotate(-18)">
+                <path d="M0 8 L46 8 L58 0 L64 4 L58 12 L46 16 L0 16 Z" fill="var(--white)" stroke="var(--gray-200)" stroke-width="1.5"/>
+                <circle cx="10" cy="12" r="3.5" fill="#C0392B"/>
+                <path d="M20 8 L20 -6 L28 2 Z" fill="var(--gray-200)"/>
+                <path d="M20 16 L20 26 L28 20 Z" fill="var(--gray-200)"/>
+              </g>
+              <path d="M18 100 Q30 92 42 100" stroke="var(--white)" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+              <path d="M150 110 Q162 102 174 110" stroke="var(--white)" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+            </svg>
+          </div>
+          <div class="step-body">
+            <span class="step-duration" style="background:var(--green-light);color:#065F46;border-color:#BBF7D0;">🎌 Selamat Datang di Jepang!</span>
+            <h3>Berangkat ke Jepang</h3>
+            <p class="desc">Setelah visa terbit, saatnya berangkat. Kamu akan disambut lembaga penerima, diberi orientasi awal, dan mulai bekerja — babak baru perjalanan kariermu dimulai dari sini.</p>
+            <div class="step-sublist">
+              <div class="sl-item"><span class="sl-num">1</span><span class="sl-text"><strong>Briefing pra-keberangkatan</strong> dari lembaga pengirim: aturan kerja, budaya, dan hal teknis hidup di Jepang.</span></div>
+              <div class="sl-item"><span class="sl-num">2</span><span class="sl-text"><strong>Penjemputan & orientasi</strong> oleh perusahaan/lembaga penerima begitu tiba di bandara Jepang.</span></div>
+              <div class="sl-item"><span class="sl-num">3</span><span class="sl-text"><strong>Pengurusan administrasi lokal</strong> — kartu penduduk (zairyu card), rekening bank, asuransi kesehatan, nomor telepon.</span></div>
+              <div class="sl-item"><span class="sl-num">4</span><span class="sl-text"><strong>Mulai bekerja</strong> dengan masa orientasi/pendampingan di minggu-minggu awal sebelum ritme kerja penuh.</span></div>
+            </div>
+            <div class="step-links">
+              <a href="kehidupan-di-jepang.html" class="step-link-btn">🏡 Gambaran Kehidupan di Jepang →</a>
+              <a href="persiapan-mental.html" class="step-link-btn">🧠 Persiapan Mental →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- DATA & FAKTA -->
+<section id="data-fakta">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow" style="color:var(--amber);">📊 Data & Fakta</span>
+      <h2>Bukan Sekadar Wacana —<br>Ini Datanya</h2>
+      <p>Beberapa angka terbaru yang menunjukkan jalur SSW peternakan ini nyata dan terus berkembang, bukan hanya cerita orang per orang.</p>
+    </div>
+    <div class="fakta-grid reveal">
+      <div class="fakta-card">
+        <div class="fc-icon">🇯🇵</div>
+        <div>
+          <div class="fc-val">336.196 orang</div>
+          <div class="fc-desc">Total pemegang visa SSW di Jepang per Juni 2025 — rekor tertinggi sejak program ini dibuka. Indonesia masuk 3 besar negara asal pekerja, setelah Vietnam.</div>
+        </div>
+      </div>
+      <div class="fakta-card">
+        <div class="fc-icon">🇮🇩</div>
+        <div>
+          <div class="fc-val">8.141 penempatan</div>
+          <div class="fc-desc">Jumlah PMI Indonesia yang ditempatkan sebagai SSW di Jepang hanya dalam periode Januari–Agustus 2024, menurut data BP2MI.</div>
+        </div>
+      </div>
+      <div class="fakta-card">
+        <div class="fc-icon">📈</div>
+        <div>
+          <div class="fc-val">820.000 pekerja</div>
+          <div class="fc-desc">Target penerimaan tenaga kerja asing SSW oleh pemerintah Jepang dalam rentang lima tahun hingga 2028 — artinya peluang masih sangat terbuka lebar.</div>
+        </div>
+      </div>
+      <div class="fakta-card">
+        <div class="fc-icon">👴</div>
+        <div>
+          <div class="fc-val">Krisis SDM Struktural</div>
+          <div class="fc-desc">Populasi usia kerja Jepang diproyeksikan terus menyusut akibat penuaan penduduk, mendorong pemerintah memperluas kuota & sektor SSW setiap tahun.</div>
+        </div>
+      </div>
+      <div class="fakta-card">
+        <div class="fc-icon">⏱️</div>
+        <div>
+          <div class="fc-val">2–3 bulan</div>
+          <div class="fc-desc">Rata-rata waktu pemrosesan Certificate of Eligibility (COE) oleh imigrasi Jepang setelah dokumen lengkap masuk — jadi rencanakan waktu dengan realistis.</div>
+        </div>
+      </div>
+      <div class="fakta-card">
+        <div class="fc-icon">🌾</div>
+        <div>
+          <div class="fc-val">16 Sektor SSW</div>
+          <div class="fc-desc">Peternakan adalah satu dari belasan sektor resmi program Tokutei Ginou, dengan sektor baru terus ditambahkan seiring kebutuhan tenaga kerja Jepang.</div>
+        </div>
+      </div>
+    </div>
+    <div class="fakta-source reveal">
+      Data dirangkum dari BP2MI (Badan Pelindungan Pekerja Migran Indonesia), Imigrasi Jepang, dan pemberitaan Kompas/Japan Times per pertengahan 2025 — angka dapat berubah mengikuti kebijakan terbaru. Selalu cek <a href="resource-resmi.html" style="color:var(--blue);font-weight:700;">sumber resmi</a> untuk info terkini.
+    </div>
+  </div>
+</section>
+
+<!-- TIPS LOLOS -->
+<section id="tips-lolos">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">💡 Tips Lolos</span>
+      <h2>Hal yang Sering Bikin<br>Proses Molor atau Gagal</h2>
+      <p>Belajar dari kesalahan umum kandidat lain supaya perjalananmu lebih lancar.</p>
+    </div>
+    <div class="dd-grid reveal">
+      <div class="dd-col do">
+        <h3>✅ Lakukan Ini</h3>
+        <div class="dd-item"><span class="mark">✓</span><span>Cicil belajar bahasa Jepang tiap hari, bukan sistem kebut semalam menjelang ujian.</span></div>
+        <div class="dd-item"><span class="mark">✓</span><span>Daftar lewat lembaga pengirim yang terverifikasi resmi di BP2MI/KP2MI.</span></div>
+        <div class="dd-item"><span class="mark">✓</span><span>Siapkan dokumen jauh-jauh hari & simpan salinan digital semuanya.</span></div>
+        <div class="dd-item"><span class="mark">✓</span><span>Latihan simulasi ujian keterampilan sektor, bukan cuma hafal teori.</span></div>
+        <div class="dd-item"><span class="mark">✓</span><span>Ikuti checklist dokumen resmi supaya tidak ada yang tertinggal di menit akhir.</span></div>
+      </div>
+      <div class="dd-col dont">
+        <h3>🚫 Hindari Ini</h3>
+        <div class="dd-item"><span class="mark">✕</span><span>Membayar biaya besar di muka ke agen yang legalitasnya belum jelas.</span></div>
+        <div class="dd-item"><span class="mark">✕</span><span>Menunda persiapan bahasa sampai mepet jadwal ujian.</span></div>
+        <div class="dd-item"><span class="mark">✕</span><span>Asal foto untuk dokumen visa tanpa cek standar yang berlaku.</span></div>
+        <div class="dd-item"><span class="mark">✕</span><span>Berasumsi satu ujian (bahasa/keterampilan) lebih penting dari yang lain.</span></div>
+        <div class="dd-item"><span class="mark">✕</span><span>Menyerah setelah satu kali gagal ujian — banyak yang lolos di percobaan kedua.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta-section">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <span class="ey">🎯 Langkah Selanjutnya</span>
+      <h2>Sudah Paham Alurnya?<br>Cek Kesiapanmu Sekarang.</h2>
+      <p>Uji seberapa siap kamu lewat quiz interaktif, atau langsung mulai checklist dokumen supaya tidak ada yang tertinggal.</p>
+      <div class="cta-btns">
+        <a href="quiz-kecocokan.html" class="btn btn-white btn-lg">🎌 Quiz Kecocokan</a>
+        <a href="checklist-dokumen.html" class="btn btn-ghost btn-lg">📋 Checklist Dokumen</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2025 <a href="index.html">TokuNou Japan</a> · Dibuat untuk keperluan edukasi 農業 · 畜産 · 日本</p>
+  </div>
+</footer>
+
+<script>
+  const bar = document.getElementById('progressBar');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (window.scrollY / h * 100) + '%';
+  });
+
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(r => obs.observe(r));
+
+  const subnavPills = document.querySelectorAll('.subnav-pill');
+  const sections = Array.from(subnavPills).map(p => document.querySelector(p.getAttribute('href')));
+  function updateSubnav() {
+    let idx = 0;
+    const scrollPos = window.scrollY + 160;
+    sections.forEach((sec, i) => { if (sec && sec.offsetTop <= scrollPos) idx = i; });
+    subnavPills.forEach((p, i) => p.classList.toggle('active', i === idx));
+  }
+  window.addEventListener('scroll', updateSubnav);
+  updateSubnav();
+</script>
+</body>
+</html>
